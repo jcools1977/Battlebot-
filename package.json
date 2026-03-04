@@ -1,0 +1,20 @@
+{
+  "name": "battlebot",
+  "version": "1.0.0",
+  "description": "Bot Battle Arena - Build skills, arm your bot, and go to war!",
+  "main": "src/index.js",
+  "bin": {
+    "battlebot": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "battle": "node src/index.js",
+    "test": "node src/test.js"
+  },
+  "keywords": ["bot", "battle", "game", "arena", "skills"],
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.6"
+  }
+}
